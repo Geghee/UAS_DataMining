@@ -1,0 +1,3 @@
+python-ai/venv/
+python-ai/__pycache__/
+*.pyc
