@@ -1,0 +1,14 @@
+CMD 1
+cd python-ai
+source venv/Scripts/activate
+pip install fastapi uvicorn ultralytics python-multipart
+python -m uvicorn main:app --reload --port 8001
+
+CMD 2
+cd laravel-web
+npm install
+npm run dev
+
+CMD 3
+cd laravel-web
+php artisan serve
